@@ -190,13 +190,13 @@ Stores user feedback.
 
 ## 🎥 Demo Video
 
-🚧 Demo video link : https://drive.google.com/file/d/1Gf5c0laoiEt5XBggiroxcvyWldj31SAA/view?usp=sharing
+Demo video link : https://drive.google.com/file/d/1Gf5c0laoiEt5XBggiroxcvyWldj31SAA/view?usp=sharing
 
 ---
 
 ## 📁 Project Documents
 
-🚧 Google Drive link : https://drive.google.com/drive/folders/1PbTOlFAisKjYtjX6ouX_CPScpcHyBB4A?usp=sharing
+Google Drive link : https://drive.google.com/drive/folders/1PbTOlFAisKjYtjX6ouX_CPScpcHyBB4A?usp=sharing
 
 ---
 
