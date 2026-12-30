@@ -206,6 +206,7 @@ Google Drive link : https://drive.google.com/drive/folders/1PbTOlFAisKjYtjX6ouX_
 
 BCA Student
 
+Note: Although this curriculum track was structured for group teams, the entire project, documentation, and demonstration were completed independently as an individual submission (Team ID left blank per program guidelines).
 ---
 
 ## 📜 License
