@@ -40,13 +40,13 @@ This folder includes:
 
 ## 🎥 Demo Video
 
-🚧 The demo video link : https://drive.google.com/file/d/1Gf5c0laoiEt5XBggiroxcvyWldj31SAA/view?usp=sharing
+ The demo video link : https://drive.google.com/file/d/1Gf5c0laoiEt5XBggiroxcvyWldj31SAA/view?usp=sharing
 
 ---
 
 ## 📁 Google Drive Folder
 
-🚧 The Google Drive project folder link : https://drive.google.com/drive/folders/1PbTOlFAisKjYtjX6ouX_CPScpcHyBB4A?usp=sharing
+ The Google Drive project folder link : https://drive.google.com/drive/folders/1PbTOlFAisKjYtjX6ouX_CPScpcHyBB4A?usp=sharing
 
 ---
 
